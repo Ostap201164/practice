@@ -20,15 +20,13 @@ app.get("/api/health", (req, res, next) => {
   res.json({ status: "ok" });
 });
 
-app.use((req, res, next) =>{
-    res.status(404).json({"message": "Route not found"})
-})
+app.use((req, res, next) => {
+  res.status(404).json({ message: "Route not found" });
+});
 
-app.use((err, req, res, next)=> {
-    const {message="Server error", status= 500} = err
-    res.status(status).json({message})
-})
-
-
+app.use((err, req, res, next) => {
+  const { message = "Server error", status = 500 } = err;
+  res.status(status).json({ message });
+});
 
 export default app;
