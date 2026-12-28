@@ -1,0 +1,56 @@
+[
+  {
+    "id": "qW3e_rT5yU7iO9pA1sD2f",
+    "title": "Налаштувати репозиторій",
+    "description": "Створити репо, додати .gitignore і README",
+    "priority": "high",
+    "status": "done",
+    "dueDate": "2027-01-05",
+    "createdAt": "2026-12-20T09:15:00.000Z"
+  },
+  {
+    "id": "Gh4jK6lZ8xC0vB2nM4qWe",
+    "title": "Описати маршрути API",
+    "description": "Таблиця методів, адрес і статусів",
+    "priority": "medium",
+    "status": "in-progress",
+    "dueDate": "2027-01-10",
+    "createdAt": "2026-12-21T11:40:00.000Z"
+  },
+  {
+    "id": "Rt6yU8iO0pA2sD4fG6hJk",
+    "title": "Підключити Joi",
+    "description": "",
+    "priority": "medium",
+    "status": "todo",
+    "dueDate": null,
+    "createdAt": "2026-12-22T14:05:00.000Z"
+  },
+  {
+    "id": "Lz1xC3vB5nM7qW9eR1tYu",
+    "title": "Написати обробник помилок",
+    "description": "Один middleware з чотирма параметрами",
+    "priority": "high",
+    "status": "todo",
+    "dueDate": "2027-01-08",
+    "createdAt": "2026-12-23T08:30:00.000Z"
+  },
+  {
+    "id": "Io2pA4sD6fG8hJ0kL2zXc",
+    "title": "Зібрати колекцію Postman",
+    "description": "Усі запити з прикладами тіл",
+    "priority": "low",
+    "status": "todo",
+    "dueDate": "2027-01-20",
+    "createdAt": "2026-12-24T16:00:00.000Z"
+  },
+  {
+    "id": "Vb3nM5qW7eR9tY1uI3oPa",
+    "title": "Провести код-рев'ю",
+    "description": "Перевірити структуру папок і назви",
+    "priority": "low",
+    "status": "in-progress",
+    "dueDate": null,
+    "createdAt": "2026-12-26T10:10:00.000Z"
+  }
+]
